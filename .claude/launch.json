@@ -1,0 +1,25 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Weekly Trading (Live)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["run.py"]
+    },
+    {
+      "name": "Dry Run (No Orders)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["run.py", "--dry-run"]
+    },
+    {
+      "name": "Backtest (2022-Now)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["backtest.py"]
+    },
+    {
+      "name": "Weekly Report",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["report.py", "--weekly"]
+    }
+  ]
+}
